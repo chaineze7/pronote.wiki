@@ -1,4 +1,4 @@
-# Tuto acccèder à l'emploi du temps pronote depuis les oridinateur du lycée Marie Curie.
+# Tuto : Acccèder à l'emploi du temps pronote depuis les oridinateur du lycée Marie Curie.
 
 ## Etape 1 : Allumer l'ordinateur 
 

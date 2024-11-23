@@ -51,3 +51,5 @@
 4. Appuyer sur la petite flèche en haut à droite de l'emploi du temps 
 
 ![edt](https://github.com/user-attachments/assets/738688b9-d3e2-4331-82b2-7851db211604)
+
+Tuto finis !
